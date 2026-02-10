@@ -1,0 +1,17 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
